@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Product Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>3D Product Showcase</h1>
+            <p>Interactive carousel with stunning 3D transitions</p>
+        </header>
+
+        <main class="showcase">
+            <div class="carousel-container">
+                <div class="carousel" id="carousel">
+                    <div class="carousel-item active" data-index="0">
+                        <img src="https://picsum.photos/400/400?random=1" alt="Product 1">
+                        <div class="product-info">
+                            <h3>Premium Headphones</h3>
+                            <p>High-quality wireless audio experience</p>
+                            <span class="price">$299</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-index="1">
+                        <img src="https://picsum.photos/400/400?random=2" alt="Product 2">
+                        <div class="product-info">
+                            <h3>Smart Watch</h3>
+                            <p>Advanced fitness tracking and notifications</p>
+                            <span class="price">$199</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-index="2">
+                        <img src="https://picsum.photos/400/400?random=3" alt="Product 3">
+                        <div class="product-info">
+                            <h3>Wireless Speaker</h3>
+                            <p>Powerful sound in portable design</p>
+                            <span class="price">$149</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-index="3">
+                        <img src="https://picsum.photos/400/400?random=4" alt="Product 4">
+                        <div class="product-info">
+                            <h3>Camera Lens</h3>
+                            <p>Professional photography equipment</p>
+                            <span class="price">$599</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-index="4">
+                        <img src="https://picsum.photos/400/400?random=5" alt="Product 5">
+                        <div class="product-info">
+                            <h3>Gaming Mouse</h3>
+                            <p>Precision gaming with customizable features</p>
+                            <span class="price">$79</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="control-btn prev" id="prevBtn" aria-label="Previous product">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="control-btn next" id="nextBtn" aria-label="Next product">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="carousel-indicators" id="indicators">
+                    <button class="indicator active" data-index="0" aria-label="Go to product 1"></button>
+                    <button class="indicator" data-index="1" aria-label="Go to product 2"></button>
+                    <button class="indicator" data-index="2" aria-label="Go to product 3"></button>
+                    <button class="indicator" data-index="3" aria-label="Go to product 4"></button>
+                    <button class="indicator" data-index="4" aria-label="Go to product 5"></button>
+                </div>
+            </div>
+
+            <div class="controls-panel">
+                <div class="auto-play-controls">
+                    <button id="playPauseBtn" class="play-btn">
+                        <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                        </svg>
+                        <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" style="display: none;">
+                            <path d="M6 4H10V20H6V4ZM14 4H18V20H14V4Z" fill="currentColor"/>
+                        </svg>
+                        <span id="playPauseText">Play</span>
+                    </button>
+                    
+                    <div class="speed-control">
+                        <label for="speedRange">Speed:</label>
+                        <input type="range" id="speedRange" min="1000" max="5000" value="3000" step="500">
+                        <span id="speedValue">3s</span>
+                    </div>
+                </div>
+
+                <div class="info-panel">
+                    <h4 id="currentProduct">Premium Headphones</h4>
+                    <p id="currentDescription">High-quality wireless audio experience</p>
+                    <span id="currentPrice" class="current-price">$299</span>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Use arrow keys or click controls to navigate • Auto-play enabled</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
